@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="courses_background">#F4F2FA</color>
+    <color name="courses_text">#29243A</color>
+    <color name="courses_secondary">#77718A</color>
+    <color name="courses_card">#FFFFFF</color>
+    <color name="courses_primary">#7655A6</color>
+</resources>

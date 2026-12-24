@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Courses List</string>
+    <string name="courses_title">Explore Courses</string>
+    <string name="courses_subtitle">Learn something new every day</string>
+    <string name="lessons_count">%1$d Lessons</string>
+
+    <string name="course_1">Programming</string>
+    <string name="course_2">Android Development</string>
+    <string name="course_3">UI/UX Design</string>
+    <string name="course_4">Database</string>
+    <string name="course_5">Networking</string>
+    <string name="course_6">Web Development</string>
+
+    <string name="course_icon_1">💻</string>
+    <string name="course_icon_2">📱</string>
+    <string name="course_icon_3">🎨</string>
+    <string name="course_icon_4">🗄️</string>
+    <string name="course_icon_5">🌐</string>
+    <string name="course_icon_6">🌍</string>
+</resources>
